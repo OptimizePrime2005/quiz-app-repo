@@ -1,0 +1,40 @@
+Complete the Sentence: まいにちしんぶん.... 読みます。_を_へ_に_が_で_I read the newspaper every day.
+Complete the Sentence: 田中さんは.... 来ていませんよ。_まだ_まで_だけ_もう_行く_Tanaka hasn't arrived yet.
+Complete the Sentence: ナイフ.... パンをきりました。_で_を_に_が_と_I cut the bread with a knife.
+Complete the Sentence: 家にかえってねたほう.... いいですよ。_が_は_に_と_で_You'd better go home and rest.
+Complete the Sentence: お母さん、もうあそびに.... もいいですか?_行って_行った_行く_行っている_行った_Mom, can I go play now?
+Complete the Sentence: すいようびには日本語のテスト.... 。_があります_がいます_はあります_はいます_はあいます_There is a Japanese language test on Wednesday.
+Complete the Sentence: あなたのかみは.... よ。_長すぎます_長いすぎます_長くすぎます_長ってすぎます_長くってすぎます_Your hair is too long.
+Complete the Sentence: わたしはけいかんに.... です。_なりたい_したい_いきたい_いたい_なきたい_I want to be a police officer.
+Complete the Sentence: わたしは、これから.... に行きます。_およぎ_およいで_およぐ_およいだ_およい_I'm going to go swimming now.
+Complete the Sentence: あの人たちはどこに行っているん 。_だろう_つもりだ_から_けれども_けろう_I wonder where those people are going.
+Complete the Sentence: りんご .... みかんを買いました。_や_が_は_へ_に_I bought apples and oranges.
+Complete the Sentence: あなたはいま、お金を .... か。_もっています_もってください_もってあります_もってです_もってありますい_Do you have any money now?
+Complete the Sentence: はる休みは .... ありますか。_どのぐらい_どちら_いくら_どれ_おか_How long do you have in spring?
+Complete the Sentence: ここにかばんを .... ないでください。_おか_おき_おく_おけ_おに_Please don't leave your bag here.
+Complete the Sentence: ゆきが、たくさんふったから、一人しか .... 。_来ませんでした_来ました_来てください_来るでしょう_来でまください_Because it snowed a lot, only one person came.
+Complete the Sentence: きのうは .... 早くかえりましたか。_どうして_どちら_いくつ_いかが_うして_Why did you come home early yesterday?
+Complete the Sentence: きのうのよるは６時に .... 、ごはんをつくりました。_かえって_かえったり_かえった_かえる_かえってる_Last night I got home at 6 o'clock and cooked dinner.
+Complete the Sentence: A［マリーさんのかさはどれですか。」 B［あれです。 .... 。」_あのあおいのです_あれはマリーさんです_あのかさはあおいです_あれはかさです_あのあーおいのです_A: Which umbrella is Marie's? B: That one. The blue one.
+Complete the Sentence: もしもし、山本です .... 、木下さんはいますか。_が_と_て_で_が_Hello, this is Yamamoto. Is Kinoshita-san here?
+Complete the Sentence: .... うんどうをしていますか。_何か_いかが_だれ_どれ_何れ_Are you doing any exercise?
+Complete the Sentence: .... な資金は、安定した経営、さらに事業拡大できるチャンスにつながります。_豊富_贅沢_幸福_多量_評判_Abundant funds lead to stable management and opportunities for further business expansion. 豊富 - abundance
+Complete the Sentence: シジンは真面目な時は本当に真面目なのですが、ちゃっかりした面や、.... が好きな面もあり、それも私と似ているかもしれません。_冗談_確認_快適_評判_幸福_Shi Jin is very serious when he's serious, but he also has a cunning side and likes to joke around, which may be similar to me. 冗談 - joke
+Complete the Sentence: 受話器を置いた大統領は、前進する .... ができていた。_覚悟_感覚_発覚_自覚_冗談_When the president hung up the phone, he was ready to move forward. 覚悟 - determination
+Complete the Sentence: 僕はすばらしいデザインを見れば元気になるし、.... 工程のわずかな違いにまでこだわる。_製造_造作_創造_製品_自然_I get excited when I see great design and I pay close attention to even the smallest differences in the manufacturing process. 製造 - manufacturing
+Complete the Sentence: 彼がここに電話をかけてきたのは単なる .... の一致かもしれない。_偶然_突然_天然_自然_製品_It may just be a coincidence that he called here. 偶然 - coincidence
+Complete the Sentence: 資金の .... を突き止めれば、テロリストを突き止め、制圧することができる。_流れ_恐れ_哀れ_連れ_通学_By tracing the flow of funds, we can track down and neutralize terrorists. 流れ - flow
+Complete the Sentence: 私は農家の長男なのですが、父が商業高校への .... を勧めてくれたのです。_進学_通学_留学_奨学_哀れ_I am the eldest son of a farming family, and my father encouraged me to go to a commercial high school. 進学 - Further education
+Complete the Sentence: 後輩に仕事のやり方について .... をしました。_アドバイス_デザイン_イメージ_アイデア_アドバス_I gave my juniors advice on how to do their jobs. アドバイス - advice
+Complete the Sentence: セミナーに参加したい人は、.... に住所、氏名、希望日を書いてください。_申込書_参考書_領収書_証明書_申収書_If you would like to participate in the seminar, please fill out the application form with your address, name, and desired date. 申込書 - application form
+Complete the Sentence: 私は、外国語を１日で .... マスターしたい。_完全_完了_完璧_完成_完学_I want to master a foreign language completely in one day. 完全 - complete
+Convert to hiragana/kanji: 指導_しどう_じどう_しとう_さしどう_さどう_指導 -> しどう (Shi dō) - guidance
+Convert to hiragana/kanji: ほしょう_保障_呆障_保章_呆章_章障_ほしょう (Hoshou) -> 保障 - security
+Convert to hiragana/kanji: 比較_ひかく_ひこう_ひくらべ_ひっかく_ひかべ_比較 -> ひかく (Hi kaku) - comparison
+Convert to hiragana/kanji: じゅうたい_渋滞_渋布_渋世_渋帯_渋精_じゅうたい (Jūtai) -> 渋滞 - congestion, delay, stagnation
+Convert to hiragana/kanji: 強力_きょうりょく_きょうりき_こうりょく_ごうりき_きこうりょく_強力 -> きょうりょく (Ki~youryoku) - cooperation
+Convert to hiragana/kanji: せいしん_精神_請神_清神_晴神_性神_せいしん (seishin) -> 精神 - spirit
+Convert to hiragana/kanji: 単語_たんご_ひとえご_だんご_すご_たすご_単語 -> たんご (tango) - word
+Convert to hiragana/kanji: せいかく_性格_生格_牲格_姓格_観格_せいかく (seikaku) -> 性格 - personality
+Convert to hiragana/kanji: 人工_じんこう_じんくう_にんくう_にんこう_じくこう_人工 -> じんこう (Jinkō) - artificial
+Convert to hiragana/kanji: かんこう_観光_観察_権察_権光_権姓_かんこう (Kankō) -> 観光 - sightseeing

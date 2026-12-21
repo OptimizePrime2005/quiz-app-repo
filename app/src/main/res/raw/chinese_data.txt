@@ -1,0 +1,40 @@
+Correct the Pinyin spelling: kwai_kuai_kai_kwuai_kuwai_quai_kuai (膾) - food dish, kuai (塊) - Chinese yuan...
+Correct the Pinyin spelling: uan_wan_an_ian_un_wun_wan (晚) - evening, late, lateness, night
+Correct the Pinyin spelling: pengyow_pengyou_pengyuo_pengyo_pengyu_penguo_pengyou (朋友) - friend
+Correct the Pinyin spelling: quian_qian_quan_kian_kuan_kuian_Qian (钱) - money/cash
+Correct the Pinyin spelling: dwo_duo_do_dwuo_dou_du_duō (多) - many or much
+Correct the Pinyin spelling: üe_yue_we_ye_ue_yu_yuè (月) - moon, yuē (约) - appointment, ...
+Correct the Pinyin spelling: shuesheng_xuesheng_shesheng_xusheng_shuxeng_xuxeng_xué shēng (学生) - student
+Correct the Pinyin spelling: jungguo_zhongguo_zonggou_zhonggou_jhongguo_zongguo_zhongguo (中国) - central state
+Correct the Pinyin spelling: hsiao_xiao_shao_xao_siao_sao_xiao (囂) - noise; clamor; hubbub; haughty; proud; arrogant
+Correct the Pinyin spelling: iao_yao_io_ao_yo_yiao_yào (要) - to want
+Convert this character to traditional Chinese: 马_馬_雲_見_這_愛_Horse (马 Simplified / 馬 Traditional)
+Convert this character to traditional Chinese: 云_雲_見_這_愛_馬_Cloud (云 Simplified / 雲 Traditional)
+Convert this character to traditional Chinese: 见_見_這_愛_馬_雲_To see/meet (见 Simplified / 見 Traditional)
+Convert this character to traditional Chinese: 这_這_愛_馬_雲_見_Here (这 Simplified / 這 Traditional)
+Convert this character to traditional Chinese: 爱_愛_馬_雲_見_這_Love (爱 Simplified / 愛 Traditional)
+Convert this character to simplified Chinese: 貓_猫_龙_开_关_来_Cat (猫 Simplified / 貓 Traditional)
+Convert this character to simplified Chinese: 龍_龙_开_关_来_猫_Dragon (龙 Simplified / 龍 Traditional)
+Convert this character to simplified Chinese: 開_开_关_来_猫_龙_To open (开 Simplified / 開 Traditional)
+Convert this character to simplified Chinese: 關_关_来_猫_龙_开_To close (关 Simplified / 關 Traditional)
+Convert this character to simplified Chinese: 來_来_猫_龙_开_关_To come (来 Simplified / 來 Traditional)
+Write this number in Chinese: 154_一百五十四_一百五十六_二百五十四_一百六十四_一百五十八_一(1) 百(hundred) 五(5) 十(tens) 四(4)
+Write this number in Chinese: 97_九十七_九十八_九十六_九十五_九十四_九(9) 十(tens) 七(7)
+Write this number in Chinese: 1,276_一千二百七十六_一千二百七十五_一千二百八十六_一千一百七十六_二千二百七十六_一(1) 千(thousand) 二(2) 百(hundred) 七(7) 十(tens) 六(6)
+Write this number in Chinese: 54_五十四_五十五_五十六_五十七_五十三_五(5) 十(tens) 四(4)
+Write this number in Chinese: 1,893,683_一百八十九万三千六百八十三_一百八十九万二千六百八十三_一百八十九万三千五百八十四_二百八十九万三千六百八十三_一百八十九万五千二百九十三_一(1) 百(hundred) 八(8) 十(tens) 九(9) 万(ten thousand) 三(3) 千(thousand) 六(6) 百(hundred) 八(8) 十(tens) 三(3)
+Complete the sentence: 他去過英國....沒去過日本 ; "He has been to England but he has not yet been to Japan."_還_只_都_就_才_The adverb 还/還 (hái) in Chinese is used to connect two separate actions done by one subject
+Complete the sentence: 他在英国....住了一个月 ; "He has only lived in England for a month."_只_都_就_才_還_To out emphasis on a small quantity, you can use 只(zhǐ) (translatabl as "only")
+Complete the sentence: 他說英國,日本....有意思 ; "He says that England and Japan are both interesting"_都_就_才_還_只_The adverb 都(dōu) is used to express "all"
+Complete the sentence: 他上了中学....开始学英文 ; "When he started middle school he began to study English."_就_才_還_只_都_The adverb 就(jiù) is used before a verb to suggest the earliness, briefness, or quickness of the action.
+Complete the sentence: 他上大學後....開始學日文 ; "Only after he started college did he begin to study Japanese."_才_還_只_都_就_The adverb 才 (cái) suggests the tardinessor lateness of an action as perceived by the speaker.
+Complete the sentence: 足球队....网球队,今天都有比赛 ; "The soccer team and the tennis team both have competitions today."_hé_háishì_huòzhě_或者_还是_跟 (gēn) and 和 (hé) are interchangeable, they both mean "and" or "with"
+Complete the sentence: 你要看足球比赛....网球比赛 ; "Would you rather watch the soccer game or the tennis match?"_还是_huòzhě_hé_跟_或者_还是 (háishì) is used in Chinese to provide options in a question.
+Complete the sentence: 足球比赛....网球比赛,我都愿意看 ; "I’ll watch either the soccer game or the tennis match."_或者_háishì_hé_还是_跟_或者 (huòzhě) means "or" like in 还是 (háishì) but 或者 is used in declarative sentences instead of questions.
+Complete the sentence: 你打棒球....打网球 ; "Do you play soccer or tennis?"_háishì_huòzhě_gēn_和_或者_还是 (háishì) is used in Chinese to provide options in a question.
+Complete the sentence: 棒球....网球我都打 ; "I play both soccer and tennis."_跟_háishì_huòzhě_或者_还是_跟 (gēn) and 和 (hé) are interchangeable, they both mean "and" or "with"
+Complete the sentence: 明天的天气好的话,我们打网球....踢足球 ; "If the weather is good tomorrow, let’s play soccer or tennis."_huòzhě_háishì_gēn_还是_和_或者 (huòzhě) means "or" like in 还是 (háishì) but 或者 is used in declarative sentences instead of questions.
+Complete the sentence: 你周末去....了? ; "Where did you go this weekend?"_哪儿_那儿_那里_这_这儿_năr(哪儿) - where
+Complete the sentence: ....是我今天买的字典.还不错. ; "This is the dictionary I bought today. It’s not bad."_这_那儿_这儿_哪儿_那里_Zhè(这) - this
+Complete the sentence: 下课以后我们都去小张....,你去吗? ; "After class we are all going to Xiao Zhang’s. Are you going?"_那儿_这儿_哪儿_这_哪里_Nàr(那儿) - there
+Complete the sentence: ....很安静,地方也很大,可以搬进来. ; "It is very peaceful here and also spacious. You can move in."_这儿_那儿_哪儿_这_哪里_Zhèr(这儿) - here
